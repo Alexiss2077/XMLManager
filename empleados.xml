@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<empresa nombre="TechCorp MX" rfc="TCM201501">
+  <departamento id="D01" nombre="Desarrollo">
+    <empleado id="E001">
+      <nombre>Ana García</nombre>
+      <puesto>Desarrolladora Senior</puesto>
+      <salario>35000</salario>
+      <fecha_ingreso>2020-03-15</fecha_ingreso>
+      <activo>true</activo>
+    </empleado>
+    <empleado id="E002">
+      <nombre>Luis Martínez</nombre>
+      <puesto>Arquitecto de Software</puesto>
+      <salario>45000</salario>
+      <fecha_ingreso>2018-07-01</fecha_ingreso>
+      <activo>true</activo>
+    </empleado>
+  </departamento>
+  <departamento id="D02" nombre="Ventas">
+    <empleado id="E003">
+      <nombre>María López</nombre>
+      <puesto>Gerente de Ventas</puesto>
+      <salario>38000</salario>
+      <fecha_ingreso>2019-01-10</fecha_ingreso>
+      <activo>true</activo>
+    </empleado>
+  </departamento>
+</empresa>

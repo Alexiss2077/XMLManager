@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuracion version="2.1">
+  <base_datos>
+    <servidor>localhost</servidor>
+    <puerto>1433</puerto>
+    <nombre>ProduccionDB</nombre>
+    <usuario>sa</usuario>
+    <timeout>30</timeout>
+  </base_datos>
+  <aplicacion>
+    <nombre>SistemaVentas</nombre>
+    <version>3.5.2</version>
+    <debug>false</debug>
+    <log_nivel>INFO</log_nivel>
+  </aplicacion>
+  <correo>
+    <smtp>mail.empresa.com</smtp>
+    <puerto>587</puerto>
+    <ssl>true</ssl>
+  </correo>
+</configuracion>
